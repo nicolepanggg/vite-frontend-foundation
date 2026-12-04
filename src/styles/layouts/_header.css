@@ -1,0 +1,7 @@
+.header{
+    .language-switcher{
+        button{
+            @apply bg-primary text-white px-2 py-2 rounded me-5 hover:bg-secondary;
+        }
+    }
+}

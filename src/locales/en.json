@@ -1,0 +1,11 @@
+{
+  "loading": "Loading...",
+  "navigation": { "home": "Home", "about": "About" },
+  "language": "Language",
+  "home": {
+    "title": "Home",
+    "description": "This is the home page. You can add your content here."
+  },
+  "about": { "description": "This is the about us page. You can add your content here." },
+  "footer": "This is the footer. You can add your content here."
+}

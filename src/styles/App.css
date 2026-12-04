@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/*Layout*/
+@import "./layouts/_login.css";
+@import "./layouts/_home.css";
+
+@import "./layouts/_header.css";
+@import "./layouts/_footer.css";
+@import "./layouts/_modal.css";
+@import "./layouts/_icons.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #004F98;
+  --secondary: #F06823;
+  --third: #0A3188;
+  --fourth: #F98F38;
+  --tertiary: #376FA6;
+}
+
+@theme {
+  /* Breakpoints and container sizes */
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1000px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1320px;
+
+  --container-sm: 540px;
+  --container-md: 720px;
+  --container-lg: 1000px;
+  --container-xl: 1140px;
+  --container-2xl: 1420px;
+
+  --container-padding: 1rem;
+  /* horizontal padding */
+
+  /* Color and font */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-third: var(--third);
+  --color-fourth: var(--fourth);
+}
+
+/* Use container with mx-auto to center and padding with CSS variable */
+.container {
+  width: 100%;
+  max-width: var(--container-2xl);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+main{
+  @apply pb-12
+}
+
+body {
+  font-family: 'Montserrat', Helvetica, Arial, sans-serif;
+}
