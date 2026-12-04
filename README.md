@@ -1,2 +1,2 @@
-# vite-frontend-foundation
-vite-frontend-foundation, Frontend structure design
+# Vite-Frontend-Foundation
+Vite-Frontend-Foundation, Frontend structure design
